@@ -7,7 +7,7 @@
 
 UAnimNotify_Ball::UAnimNotify_Ball()
 {
-	
+	EventTag = FGameplayTag::RequestGameplayTag(FName("Event.Montage.Fireball"));
 }
 
 void UAnimNotify_Ball::Notify(USkeletalMeshComponent* MeshComp, UAnimSequenceBase* Animation, const FAnimNotifyEventReference& EventReference)
